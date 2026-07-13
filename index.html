@@ -1,0 +1,1009 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>CV | Abdul Rahman Syarwani</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"/>
+
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(135deg,#091540,#17375E,#0E2954);
+overflow-x:hidden;
+}
+
+body::-webkit-scrollbar{
+width:8px;
+}
+
+body::-webkit-scrollbar-thumb{
+background:#3b82f6;
+border-radius:20px;
+}
+
+#loading{
+
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:#091540;
+display:flex;
+justify-content:center;
+align-items:center;
+z-index:9999;
+
+}
+
+.loader{
+
+width:80px;
+height:80px;
+border:8px solid rgba(255,255,255,.2);
+border-top:8px solid white;
+border-radius:50%;
+animation:putar 1s linear infinite;
+
+}
+
+@keyframes putar{
+
+100%{
+transform:rotate(360deg);
+}
+
+}
+
+.container{
+
+max-width:1250px;
+margin:50px auto;
+background:white;
+border-radius:25px;
+overflow:hidden;
+display:grid;
+grid-template-columns:360px 1fr;
+box-shadow:0 20px 60px rgba(0,0,0,.4);
+
+}
+
+.sidebar{
+
+background:linear-gradient(180deg,#17375E,#0b1c35);
+padding:40px 30px;
+color:white;
+position:relative;
+
+}
+
+.sidebar::before{
+
+content:"";
+position:absolute;
+width:250px;
+height:250px;
+background:rgba(255,255,255,.08);
+border-radius:50%;
+top:-100px;
+right:-120px;
+
+}
+
+.sidebar::after{
+
+content:"";
+position:absolute;
+width:180px;
+height:180px;
+background:rgba(255,255,255,.05);
+border-radius:50%;
+bottom:-70px;
+left:-80px;
+
+}
+
+.photo{
+
+width:220px;
+height:220px;
+margin:auto;
+border-radius:50%;
+overflow:hidden;
+border:6px solid white;
+box-shadow:0 15px 35px rgba(0,0,0,.4);
+transition:.4s;
+
+}
+
+.photo:hover{
+
+transform:scale(1.05);
+
+}
+
+.photo img{
+
+width:100%;
+height:100%;
+object-fit:cover;
+
+}
+
+.name{
+
+margin-top:25px;
+text-align:center;
+
+}
+
+.name h1{
+
+font-size:30px;
+font-weight:700;
+
+}
+
+.name p{
+
+font-size:15px;
+opacity:.8;
+margin-top:8px;
+
+}
+
+.contact{
+
+margin-top:35px;
+
+}
+
+.contact h2{
+
+font-size:18px;
+margin-bottom:15px;
+
+}
+
+.contact div{
+
+margin:15px 0;
+display:flex;
+align-items:center;
+gap:15px;
+
+}
+
+.contact i{
+
+font-size:18px;
+width:25px;
+
+}
+
+.skill{
+
+margin-top:40px;
+
+}
+
+.skill h2{
+
+margin-bottom:20px;
+
+}
+
+.bar{
+
+margin-bottom:18px;
+
+}
+
+.bar span{
+
+font-size:14px;
+
+}
+
+.progress{
+
+margin-top:6px;
+height:10px;
+background:rgba(255,255,255,.2);
+border-radius:20px;
+overflow:hidden;
+
+}
+
+.progress div{
+
+height:100%;
+background:#59b2ff;
+border-radius:20px;
+
+}
+
+.main{
+
+padding:50px;
+
+}
+
+.section{
+
+margin-bottom:45px;
+
+}
+
+.section h2{
+
+font-size:28px;
+margin-bottom:20px;
+color:#17375E;
+position:relative;
+
+}
+
+.section h2::after{
+
+content:"";
+position:absolute;
+left:0;
+bottom:-8px;
+width:70px;
+height:4px;
+background:#3b82f6;
+border-radius:20px;
+
+}
+
+.summary{
+
+line-height:1.9;
+color:#555;
+font-size:15px;
+
+}
+
+.timeline{
+
+border-left:3px solid #3b82f6;
+padding-left:25px;
+
+}
+
+.timeline-item{
+
+margin-bottom:35px;
+position:relative;
+
+}
+
+.timeline-item::before{
+
+content:"";
+position:absolute;
+left:-35px;
+top:5px;
+width:18px;
+height:18px;
+background:#3b82f6;
+border-radius:50%;
+
+}
+
+.timeline-item h3{
+
+color:#17375E;
+
+}
+
+.timeline-item small{
+
+color:#888;
+
+}
+
+.timeline-item p{
+
+margin-top:10px;
+color:#555;
+line-height:1.8;
+
+}
+.card-grid{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+gap:20px;
+
+}
+
+.card{
+
+background:#f8fbff;
+border-radius:18px;
+padding:25px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+transition:.35s;
+
+}
+
+.card:hover{
+
+transform:translateY(-8px);
+box-shadow:0 15px 35px rgba(0,0,0,.15);
+
+}
+
+.card i{
+
+font-size:35px;
+color:#3b82f6;
+margin-bottom:15px;
+
+}
+
+.card h3{
+
+margin-bottom:10px;
+color:#17375E;
+
+}
+
+.card p{
+
+color:#666;
+line-height:1.7;
+
+}
+
+.portfolio{
+
+background:#17375E;
+padding:25px;
+border-radius:18px;
+color:white;
+
+}
+
+.portfolio a{
+
+display:inline-block;
+margin-top:18px;
+background:white;
+color:#17375E;
+padding:12px 20px;
+border-radius:50px;
+text-decoration:none;
+font-weight:600;
+transition:.3s;
+
+}
+
+.portfolio a:hover{
+
+transform:scale(1.05);
+
+}
+
+.btn-download{
+
+position:fixed;
+bottom:30px;
+right:30px;
+background:#3b82f6;
+color:white;
+padding:16px 25px;
+border:none;
+border-radius:50px;
+font-size:16px;
+cursor:pointer;
+box-shadow:0 15px 30px rgba(0,0,0,.3);
+z-index:999;
+
+}
+
+.btn-download:hover{
+
+background:#2563eb;
+
+}
+
+footer{
+
+padding:25px;
+text-align:center;
+color:#777;
+font-size:14px;
+
+}
+
+@media(max-width:900px){
+
+.container{
+
+grid-template-columns:1fr;
+
+}
+
+.main{
+
+padding:30px;
+
+}
+
+.sidebar{
+
+text-align:center;
+
+}
+
+.photo{
+
+width:180px;
+height:180px;
+
+}
+
+}
+#cursor{
+position:fixed;
+width:18px;
+height:18px;
+background:#59b2ff;
+border-radius:50%;
+pointer-events:none;
+transform:translate(-50%,-50%);
+box-shadow:0 0 20px #59b2ff;
+z-index:99999;
+transition:.08s;
+}
+
+#particles{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+pointer-events:none;
+z-index:-1;
+background:
+radial-gradient(circle at 20% 30%,rgba(255,255,255,.12) 2px,transparent 3px),
+radial-gradient(circle at 70% 20%,rgba(255,255,255,.1) 2px,transparent 3px),
+radial-gradient(circle at 40% 80%,rgba(255,255,255,.15) 2px,transparent 3px),
+radial-gradient(circle at 80% 70%,rgba(255,255,255,.12) 2px,transparent 3px);
+animation:moveBg 25s linear infinite;
+}
+
+@keyframes moveBg{
+
+0%{
+transform:translateY(0px);
+}
+
+100%{
+transform:translateY(-250px);
+}
+
+}
+
+.photo{
+
+animation:floatPhoto 5s ease-in-out infinite;
+
+}
+
+@keyframes floatPhoto{
+
+0%,100%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-10px);
+
+}
+
+}
+
+.counter{
+
+font-size:42px;
+font-weight:bold;
+color:#3b82f6;
+
+}
+
+</style>
+
+</head>
+
+<body>
+<div id="cursor"></div>
+
+<div id="particles"></div>
+
+<div id="loading">
+
+<div class="loader"></div>
+
+</div>
+
+<button class="btn-download" onclick="downloadPDF()">
+
+<i class="fa-solid fa-download"></i>
+
+Download PDF
+
+</button>
+
+<div class="container" id="cv">
+
+<div class="sidebar" data-aos="fade-right">
+
+<div class="photo">
+
+<img src="IMG-20260713-WA0012.jpg">
+
+</div>
+
+<div class="name">
+
+<h1>Abdul Rahman Syarwani</h1>
+
+<p>Future International Singer</p>
+
+</div>
+
+<div class="contact">
+
+<h2><i class="fa-solid fa-address-card"></i> Profil</h2>
+
+<div>
+<i class="fa-solid fa-location-dot"></i>
+<span>Serang, Banten</span>
+</div>
+
+<div>
+<i class="fa-solid fa-cake-candles"></i>
+<span>21 Juni 2006</span>
+</div>
+
+<div>
+<i class="fa-solid fa-user-graduate"></i>
+<span>Kelas 12 SMA</span>
+</div>
+
+</div>
+
+<div class="skill">
+
+<h2><i class="fa-solid fa-star"></i> Skills</h2>
+
+<div class="bar">
+
+<span>Bernyanyi</span>
+
+<div class="progress">
+
+<div style="width:95%"></div>
+
+</div>
+
+</div>
+
+<div class="bar">
+
+<span>Dance</span>
+
+<div class="progress">
+
+<div style="width:90%"></div>
+
+</div>
+
+</div>
+
+<div class="bar">
+
+<span>Membuat Film</span>
+
+<div class="progress">
+
+<div style="width:92%"></div>
+
+</div>
+
+</div>
+
+<div class="bar">
+
+<span>Menggambar</span>
+
+<div class="progress">
+
+<div style="width:85%"></div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="main">
+
+<section class="section" data-aos="fade-up">
+
+<h2>Tentang Saya</h2>
+
+<p class="summary">
+
+Saya adalah siswa kelas 12 di Seribu Bulan Boarding School yang memiliki minat besar di bidang seni kreatif. Saya aktif dalam bernyanyi, dance, membuat film pendek, dan menggambar. Saya senang bekerja sama dalam tim, mudah belajar hal baru, dan terus mengembangkan kemampuan untuk mencapai cita-cita menjadi penyanyi go international.
+
+</p>
+
+</section>
+<section class="section" data-aos="fade-up">
+
+<h2>Pendidikan</h2>
+
+<div class="timeline">
+
+<div class="timeline-item">
+
+<h3>Seribu Bulan Boarding School</h3>
+
+<small>2024 - Sekarang</small>
+
+<p>
+Menempuh pendidikan tingkat SMA dan aktif mengembangkan kemampuan akademik maupun non-akademik di bidang seni dan organisasi.
+</p>
+
+</div>
+
+<div class="timeline-item">
+
+<h3>PKBM Satu Benih</h3>
+
+<small>2021 - 2024</small>
+
+<p>
+Menyelesaikan pendidikan tingkat SMP serta mengikuti berbagai kegiatan sekolah.
+</p>
+
+</div>
+
+<div class="timeline-item">
+
+<h3>Yayasan Satu Benih</h3>
+
+<small>2015 - 2021</small>
+
+<p>
+Menyelesaikan pendidikan tingkat Sekolah Dasar dan mulai mengembangkan minat di bidang seni.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section" data-aos="fade-up">
+
+<h2>Organisasi</h2>
+
+<div class="card-grid">
+
+<div class="card">
+
+<i class="fa-solid fa-users"></i>
+
+<h3>Panitia Summer Camp</h3>
+
+<p>
+
+Panitia Summer Camp 1.500 Anak Yatim (2025–2026). Bertanggung jawab membantu jalannya kegiatan dan bekerja sama dalam tim.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-school"></i>
+
+<h3>OSIS</h3>
+
+<p>
+
+Aktif mengikuti Organisasi Siswa Intra Sekolah untuk melatih jiwa kepemimpinan, tanggung jawab, dan kerja sama.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section" data-aos="fade-up">
+
+<h2>Prestasi</h2>
+
+<div class="card-grid">
+
+<div class="card">
+
+<i class="fa-solid fa-film"></i>
+
+<h3>Pembuatan Film Pendek</h3>
+
+<p>
+
+Membuat karya film pendek sebagai media kreativitas dan pembelajaran dalam dunia perfilman.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-person-dancing"></i>
+
+<h3>Lomba Tari</h3>
+
+<p>
+
+Mengikuti perlombaan tari sebagai bentuk pengembangan bakat dan kepercayaan diri.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-palette"></i>
+
+<h3>Seni Lukis</h3>
+
+<p>
+
+Menghasilkan berbagai karya seni lukis sebagai bentuk ekspresi kreativitas.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section" data-aos="fade-up">
+
+<h2>Hobi</h2>
+
+<div class="card-grid">
+
+<div class="card">
+<i class="fa-solid fa-microphone"></i>
+<h3>Bernyanyi</h3>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-music"></i>
+<h3>Dance</h3>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-video"></i>
+<h3>Membuat Film</h3>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-paintbrush"></i>
+<h3>Menggambar</h3>
+</div>
+
+</div>
+
+</section>
+
+<section class="section" data-aos="fade-up">
+
+<h2>Portofolio</h2>
+
+<div class="portfolio">
+
+<h3><i class="fa-brands fa-youtube"></i> ATH Cinema</h3>
+
+<p>
+
+Kumpulan hasil karya film pendek yang saya buat dapat dilihat melalui channel YouTube ATH Cinema.
+
+</p>
+
+<a href="https://youtube.com/@athcinema?si=bO-QY3dTd6QNqbQn" target="_blank">
+
+🎬 Lihat Portofolio
+
+</a>
+
+</div>
+
+</section>
+<section class="section" data-aos="fade-up">
+
+<h2>Cita-cita</h2>
+
+<div class="card">
+
+<i class="fa-solid fa-earth-asia"></i>
+
+<h3>Penyanyi Go International</h3>
+
+<p>
+
+Saya bercita-cita menjadi penyanyi go international yang mampu menginspirasi banyak orang melalui karya musik, penampilan, dan kreativitas di dunia hiburan.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="section" data-aos="zoom-in">
+
+<h2>Statistik</h2>
+
+<div class="card-grid">
+
+<div class="card" style="text-align:center;">
+<h1 style="color:#3b82f6;">3+</h1>
+<p>Pendidikan</p>
+</div>
+
+<div class="card" style="text-align:center;">
+<h1 style="color:#3b82f6;">2</h1>
+<p>Organisasi</p>
+</div>
+
+<div class="card" style="text-align:center;">
+<h1 style="color:#3b82f6;">3</h1>
+<p>Prestasi</p>
+</div>
+
+<div class="card" style="text-align:center;">
+<h1 style="color:#3b82f6;">1</h1>
+<p>Portofolio YouTube</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 Abdul Rahman Syarwani • Designed with ❤️ using HTML, CSS & JavaScript
+
+</footer>
+
+</div>
+
+</div>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script>
+
+AOS.init({
+duration:1200,
+once:true
+});
+
+window.onload=()=>{
+
+setTimeout(()=>{
+
+loading.style.display="none";
+
+},1200);
+
+}
+
+document.addEventListener("mousemove",(e)=>{
+
+cursor.style.left=e.clientX+"px";
+cursor.style.top=e.clientY+"px";
+
+});
+
+function downloadPDF(){
+
+const cv=document.getElementById("cv");
+
+html2pdf().set({
+
+margin:0,
+filename:"CV-Abdul-Rahman-Syarwani.pdf",
+image:{
+type:"jpeg",
+quality:1
+},
+html2canvas:{
+scale:2
+},
+jsPDF:{
+unit:"mm",
+format:"a4",
+orientation:"portrait"
+}
+
+}).from(cv).save();
+
+}
+
+const counters=document.querySelectorAll(".counter");
+
+const speed=150;
+
+counters.forEach(counter=>{
+
+const update=()=>{
+
+const target=+counter.dataset.target;
+
+const count=+counter.innerText;
+
+const inc=target/speed;
+
+if(count<target){
+
+counter.innerText=Math.ceil(count+inc);
+
+setTimeout(update,20);
+
+}else{
+
+counter.innerText=target;
+
+}
+
+}
+
+update();
+
+});
+
+</script>
+
+</body>
+
+</html>
